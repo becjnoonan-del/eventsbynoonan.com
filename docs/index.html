@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events by Noonan | Coming Soon</title>
+<meta name="description" content="Events by Noonan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#2b2420; --soft:#7a6c62; --gold:#b08d57; --bg:#f7f2ec; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body {
+    background: radial-gradient(ellipse at top, #fffaf4 0%, var(--bg) 60%, #efe6db 100%);
+    color:var(--ink); font-family:Inter, system-ui, sans-serif;
+    display:flex; align-items:center; justify-content:center; text-align:center; padding:2rem;
+  }
+  main { max-width:36rem; }
+  .eyebrow { letter-spacing:.32em; text-transform:uppercase; font-size:.75rem; color:var(--gold); font-weight:500; }
+  h1 { font-family:"Cormorant Garamond", Georgia, serif; font-weight:500; font-size:clamp(3rem, 10vw, 5.5rem); line-height:1; margin:1.25rem 0 .5rem; }
+  h1 em { color:var(--gold); }
+  .rule { width:4rem; height:1px; background:var(--gold); margin:1.75rem auto; }
+  p { color:var(--soft); font-size:1.05rem; line-height:1.7; }
+  a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:2px; font-weight:500; }
+  a:hover { color:var(--gold); }
+  footer { margin-top:3rem; font-size:.8rem; color:var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Coming Soon</div>
+  <h1>Events <em>by</em> Noonan</h1>
+  <div class="rule"></div>
+  <footer>&copy; <span id="y">2026</span> Events by Noonan</footer>
+</main>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
